@@ -1,0 +1,17 @@
+{
+  "name": "swell-street",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Surf the markets: a big wave surfing game where the wave is a live price chart.",
+  "author": "Dervin Dimanche (https://github.com/dervinevolve)",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node dev.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.0.0",
+    "esbuild": "^0.28.2"
+  }
+}
